@@ -129,6 +129,13 @@ html, body { max-width: 100%; overflow-x: hidden; }
   "description": "東京都葛飾区堀切で活動する幼児・小学生向けサッカークラブ。初心者・女の子歓迎、保護者当番なし、無料体験受付中。"
 }
 </script>
+<style>
+.night-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:920px;margin:0 auto 30px}
+.night-photo{margin:0;background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.night-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.night-photo figcaption{padding:12px 16px;color:var(--deep);font-weight:900;text-align:center}
+@media(max-width:640px){.night-gallery{grid-template-columns:1fr;gap:14px}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -226,19 +233,9 @@ html, body { max-width: 100%; overflow-x: hidden; }
 <section id="members">
   <div class="container split">
     <div>
-      <div class="section-title" style="text-align:left;margin-bottom:22px;"><span class="eyebrow">MEMBERS</span><h2>現在の在籍人数と募集目標</h2><p>令和8年6月1日現在の学年別人数です。<strong>各学年15名程度</strong>を目標に募集しています。</p></div>
-      <table class="member-table"><tr><th>キッズ</th><th>1年</th><th>2年</th><th>3年</th><th>4年</th><th>5年</th><th>6年</th></tr><tr><td><strong>3</strong><br>名</td><td><strong>3</strong><br>名<br><span class="recruit-flag">募集中</span></td><td><strong>8</strong><br>名</td><td><strong>9</strong><br>名</td><td><strong>2</strong><br>名<br><span class="recruit-flag">募集中</span></td><td><strong>1</strong><br>名<br><span class="recruit-flag">募集中</span></td><td><strong>20</strong><br>名</td></tr></table>
-      <div class="member-cards" aria-label="在籍人数">
-        <div class="member-card-grid">
-          <div class="member-card"><span>キッズ</span><strong>3名</strong></div>
-          <div class="member-card"><span>1年生</span><strong>3名</strong><em class="member-badge">募集中</em></div>
-          <div class="member-card"><span>2年生</span><strong>8名</strong></div>
-          <div class="member-card"><span>3年生</span><strong>9名</strong></div>
-          <div class="member-card"><span>4年生</span><strong>2名</strong><em class="member-badge">募集中</em></div>
-          <div class="member-card"><span>5年生</span><strong>1名</strong><em class="member-badge">募集中</em></div>
-          <div class="member-card"><span>6年生</span><strong>20名</strong></div>
-        </div>
-      </div>
+      <div class="section-title" style="text-align:left;margin-bottom:22px;"><span class="eyebrow">MEMBERS</span><h2>現在の在籍人数と募集目標</h2><p><span id="member-count-date">令和8年11月29日</span>現在の学年別人数です。<strong>各学年15名程度</strong>を目標に募集しています。</p></div>
+      <table class="member-table" aria-label="学年別の在籍人数"><thead><tr id="member-table-head"></tr></thead><tbody><tr id="member-table-row"></tr></tbody></table>
+      <div class="member-cards" aria-label="在籍人数"><div class="member-card-grid" id="member-card-grid"></div></div>
       <p class="photo-note">現在<strong>すべての学年で募集</strong>しています。特に1年生・4年生・5年生は少人数のため、新しい仲間を歓迎しています。</p>
     </div>
     <div class="target-box"><strong>各学年15名程度を目標に新しい仲間を募集中</strong><p>各学年15名程度を目標に、幼児・小学生の新メンバーを募集しています。はじめてのサッカーはもちろん、4年生・5年生からのスタートも大歓迎。学年の途中からの入団でも、すぐに馴染めるようコーチと仲間がサポートします。</p><p>他チームで活動しているお子さまも、環境が合うかどうかを見たい場合は、まずは見学・体験からご相談ください。</p><a class="btn btn-primary" href="#trial">体験の流れを見る</a></div>
@@ -357,7 +354,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
       <tr><th>設立</th><td>2000年5月</td></tr>
       <tr><th>対象</th><td>幼児・小学1年生〜小学6年生</td></tr>
       <tr><th>練習場所</th><td>旧小谷野小学校<br>〒124-0006 東京都葛飾区堀切4丁目60−18</td></tr>
-      <tr><th>練習時間</th><td>3年生以下：土曜・日曜 9:00〜12:00<br>4年生以上：土曜・日曜 13:00〜16:00<br>3年生以上：土曜ナイター 19:00〜21:00（青葉中学校）<br><span class="note-small">※ナイター練習は、グラウンド整備のため2026年6月中旬〜10月中旬まで中止となります。<br>※練習時間・練習場所は、施設の予約状況や大会・行事等により変更となる場合があります。</span></td></tr>
+      <tr><th>練習時間</th><td>3年生以下：土曜・日曜 9:00〜12:00<br>4年生以上：土曜・日曜 13:00〜16:00<br>3年生以上：土曜ナイター 19:00〜21:00（青葉中学校）<br><span class="note-small">※ナイター練習は、学校施設の整備などにより休止となる場合があります。<br>※練習時間・練習場所は、施設の予約状況や大会・行事等により変更となる場合があります。</span></td></tr>
       <tr><th>会費</th><td>月会費：3,000円（スポーツ保険込み）<br>ユニフォーム代：別途</td></tr>
       <tr><th>保護者負担</th><td>保護者の決まった当番はありません。ただし、大会やイベント時などに年数回お手伝いをお願いする場合があります。</td></tr>
       <tr><th>活動内容</th><td>日ごろの練習、少年・少女サッカー大会への参加、地域のチームとの練習試合、秋合宿、6年生を送る会、親子イベントなど</td></tr>
@@ -368,18 +365,22 @@ html, body { max-width: 100%; overflow-x: hidden; }
 <section id="photos" class="section-light">
   <div class="container">
     <div class="section-title">
-      <span class="eyebrow">INSTAGRAM</span>
-      <h2>最新の活動はInstagramでご覧ください</h2>
-      <p>練習や試合の様子は、公式Instagram <strong>@naoki_jr_sc</strong> で発信しています。最新情報はInstagramからご確認ください。</p>
+      <span class="eyebrow">NIGHT PRACTICE</span>
+      <h2>ナイター練習の様子</h2>
+      <p>照明の下で、仲間と一緒にボールを追いかけています。</p>
+    </div>
+    <div class="night-gallery">
+      <figure class="night-photo"><img src="night-practice-1.jpg" alt="ナイターのグラウンドで練習する子どもたち" loading="lazy"><figcaption>ナイター練習の様子</figcaption></figure>
+      <figure class="night-photo"><img src="night-practice-2.jpg" alt="照明の下でサッカーの練習に取り組む子どもたち" loading="lazy"><figcaption>仲間と一緒に練習</figcaption></figure>
     </div>
     <div class="concept-box" style="text-align:center;max-width:760px;margin:0 auto;">
-      <h3 style="margin:0 0 10px;color:var(--deep);font-size:22px;">練習風景・試合の様子を発信中</h3>
-      <p style="margin:0;color:var(--muted);">写真や活動報告はInstagramにまとめています。体験前にチームの雰囲気を確認したい方は、下のボタンからご覧ください。</p>
+      <h3 style="margin:0 0 10px;color:var(--deep);font-size:22px;">最新情報はInstagramで発信中</h3>
+      <p style="margin:0;color:var(--muted);">そのほかの練習や試合の様子は、公式Instagram <strong>@naoki_jr_sc</strong> でもご覧いただけます。</p>
       <div class="cta-row" style="justify-content:center;margin-top:22px;">
         <a class="btn btn-primary" href="https://www.instagram.com/naoki_jr_sc/" target="_blank" rel="noopener">Instagramで活動の様子を見る</a>
       </div>
     </div>
-    <p class="photo-note" style="text-align:center;">掲載している写真は、すべて保護者の許可を得たものを使用しています。</p>
+    <p class="photo-note" style="text-align:center;">掲載している写真は、保護者の許可を得たものを使用しています。</p>
   </div>
 </section>
 
@@ -460,5 +461,64 @@ html, body { max-width: 100%; overflow-x: hidden; }
 </section>
 </main>
 
+<!-- 人数変更は、下の「人数設定」ブロックの count の数字を書き換えるだけで反映されます。更新日もあわせて変更してください。 -->
+<script id="member-count-config" type="application/json">
+{
+  "asOf": "令和8年11月29日",
+  "members": [
+    { "tableLabel": "キッズ", "cardLabel": "キッズ", "count": 3 },
+    { "tableLabel": "1年", "cardLabel": "1年生", "count": 4, "recruiting": true },
+    { "tableLabel": "2年", "cardLabel": "2年生", "count": 10 },
+    { "tableLabel": "3年", "cardLabel": "3年生", "count": 13 },
+    { "tableLabel": "4年", "cardLabel": "4年生", "count": 2, "recruiting": true },
+    { "tableLabel": "5年", "cardLabel": "5年生", "count": 1, "recruiting": true },
+    { "tableLabel": "6年", "cardLabel": "6年生", "count": 20 }
+  ]
+}
+</script>
+<script>
+  const memberConfig = JSON.parse(document.getElementById('member-count-config').textContent);
+  document.getElementById('member-count-date').textContent = memberConfig.asOf;
+
+  const tableHead = document.getElementById('member-table-head');
+  const tableRow = document.getElementById('member-table-row');
+  const cardGrid = document.getElementById('member-card-grid');
+
+  memberConfig.members.forEach((member) => {
+    const count = Number(member.count);
+    const th = document.createElement('th');
+    th.scope = 'col';
+    th.textContent = member.tableLabel;
+    tableHead.appendChild(th);
+
+    const td = document.createElement('td');
+    const strong = document.createElement('strong');
+    strong.textContent = count;
+    td.append(strong, document.createElement('br'), '名');
+    if (member.recruiting) {
+      td.append(document.createElement('br'));
+      const badge = document.createElement('span');
+      badge.className = 'recruit-flag';
+      badge.textContent = '募集中';
+      td.appendChild(badge);
+    }
+    tableRow.appendChild(td);
+
+    const card = document.createElement('div');
+    card.className = 'member-card';
+    const label = document.createElement('span');
+    label.textContent = member.cardLabel;
+    const cardCount = document.createElement('strong');
+    cardCount.textContent = `${count}名`;
+    card.append(label, cardCount);
+    if (member.recruiting) {
+      const badge = document.createElement('em');
+      badge.className = 'member-badge';
+      badge.textContent = '募集中';
+      card.appendChild(badge);
+    }
+    cardGrid.appendChild(card);
+  });
+</script>
 </body>
 </html>
